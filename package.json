@@ -1,0 +1,11 @@
+{
+  "name": "ai-writing-classroom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI 글쓰기 교실 - static frontend + Vercel-style serverless API functions",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "start": "node dev-server.js"
+  }
+}
