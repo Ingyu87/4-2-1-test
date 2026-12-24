@@ -69,3 +69,33 @@ body::before {
 #app:hover .background-character {
     transform: scale(1.1);
 }
+
+.classroom-footer{width:100%;padding:12px 10px;display:flex;justify-content:center;flex-wrap:wrap;align-items:center;gap:6px 18px;color:#46576d;background:#fffffff2;text-align:center;font:normal 12px/1.55 'Noto Sans KR',sans-serif;z-index:4}
+.classroom-footer nav{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.classroom-footer nav a{font-weight:600;color:#254c5e;text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:3px solid #e98a2a;outline-offset:3px}
+h1,h2,h3,button,p,label{word-break:keep-all;overflow-wrap:anywhere}
+input,textarea,button,select{max-width:100%}button{touch-action:manipulation}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+.chapter-art{display:block;width:min(240px,60%);height:auto;margin:0 auto 18px}
+
+body{display:flex;flex-direction:column;min-height:100dvh;justify-content:space-between;background:#f2f4fa}
+#app{margin:auto}
+#storySelectionPage{padding:clamp(16px,3vw,32px);border:1px solid #c6d7e1;box-shadow:0 14px 50px #133d5e18;max-width:615px}
+#storySelectionPage .chapter-art{margin-bottom:8px}
+#storySelectionPage p{margin:12px auto}
+#storySelectionPage .gap-4{gap:10px}
+#storySelectionPage button{border-radius:12px}
+#storySelectionPage .grade-btn,#storySelectionPage .length-btn{padding-inline:8px;flex:1;min-height:46px}
+#storySelectionPage .mb-8,#storySelectionPage .mb-6{margin-bottom:16px}
+#storySelectionPage .grade-btn{background:#286485}
+#storySelectionPage .grade-btn.ring-4,#storySelectionPage .length-btn.ring-4{background:#0f665e;color:white}
+#storySelectionPage h1{color:#12394b}
+#storySelectionPage .length-btn{color:#193346}
+#generateStoryBtn:enabled,#submitBtn:enabled{background:#13685d}
+#storyText{line-height:1.92}
+#storyImage{max-height:260px;object-fit:contain}
+#feedbackContent>div>div.flex{flex-wrap:wrap}
+#writingPage .md\:grid-cols-2{min-width:0}
+[hidden]{display:none!important}
+@media(max-width:720px){#app{padding:10px}#storySelectionPage h1{font-size:23px}#storySelectionPage p{font-size:15px}#storySelectionPage .chapter-art{width:150px}#writingPage .p-6{padding:14px}#writingPage .gap-8{gap:12px}#writingPage .writing-textarea{height:140px}#writingPage>div>div:first-child{height:auto;max-height:35dvh}}
