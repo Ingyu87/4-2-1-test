@@ -99,3 +99,35 @@ body{display:flex;flex-direction:column;min-height:100dvh;justify-content:space-
 #writingPage .md\:grid-cols-2{min-width:0}
 [hidden]{display:none!important}
 @media(max-width:720px){#app{padding:10px}#storySelectionPage h1{font-size:23px}#storySelectionPage p{font-size:15px}#storySelectionPage .chapter-art{width:150px}#writingPage .p-6{padding:14px}#writingPage .gap-8{gap:12px}#writingPage .writing-textarea{height:140px}#writingPage>div>div:first-child{height:auto;max-height:35dvh}}
+
+/* Full-width classroom */
+html,body{margin:0;padding:0;width:100%;background:#f5f7fa;font-family:"Malgun Gothic",sans-serif}
+body .background-character{display:none}
+#app{margin:0;max-width:none;width:100%;padding:0;flex:1}
+#storySelectionPage:not(.hidden){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:calc(100dvh - 47px);max-width:none;width:100%;border:0;border-radius:0;padding:0;box-shadow:none}
+.story-cover,.story-controls{display:flex;min-width:0;flex-direction:column;justify-content:center;padding:clamp(24px,3vw,64px)}
+.story-cover{align-items:center;background:radial-gradient(ellipse at 25% 65%,#286690,transparent 72%),linear-gradient(160deg,#13294a,#173e6f);color:white;text-align:center}
+.story-sky{width:100%;max-height:43dvh;display:block;margin:0 0 clamp(18px,3vh,38px)}
+#storySelectionPage .story-cover h1{font-size:clamp(27px,3.5vw,72px);line-height:1.25;font-weight:900;letter-spacing:-.045em;color:#ffefc7;margin:0}
+#storySelectionPage .story-cover p{color:#dcebf8;font-size:clamp(16px,1.34vw,25px);line-height:1.62;text-wrap:balance}
+#storySelectionPage .story-controls{text-align:left;background:#fffef9}
+#storySelectionPage .story-controls :is(p,h2){font-size:clamp(18px,1.58vw,32px);color:#143656;font-weight:800;margin:0 0 16px}
+#storySelectionPage .story-controls button{font-size:clamp(17px,1.3vw,26px);min-height:clamp(54px,8vh,90px);padding-block:10px;border-radius:16px;transition:background .18s,border-color .18s}
+#storySelectionPage .story-controls :is(.grade-btn,.length-btn){background:#eff4f8;border:2px solid #dae4ec;box-shadow:0 3px 0 #d5e0ea;color:#213f5e}
+#storySelectionPage .story-controls .ring-4{background:#215688;border-color:#113856;color:white;box-shadow:0 3px 0 #102f55}
+#storySelectionPage .story-controls :is(#gradeButtons,#lengthButtons){margin:0 0 clamp(24px,5vh,60px);gap:clamp(8px,1.2vw,24px)}
+#storySelectionPage #sampleStory{background:#ffda91;color:#58370d;box-shadow:0 3px 0 #e8be6d}
+#storySelectionPage #generateStoryBtn:enabled{background:#175687}
+#writingPage,#feedbackPage{width:100%;padding:clamp(8px,1.15vw,20px)}
+#writingPage>div{gap:clamp(10px,1vw,20px)}
+#writingPage>div>div{min-width:0}
+@media(max-width:760px){
+#storySelectionPage:not(.hidden){display:flex;flex-direction:column;min-height:calc(100dvh - 67px)}
+.story-cover,.story-controls{padding:14px;flex:auto}
+.story-sky{height:clamp(100px,18vh,170px);margin:0 0 8px}
+#storySelectionPage .story-cover h1{font-size:clamp(23px,6.5vw,34px)}
+#storySelectionPage .story-cover p{font-size:14px;margin:6px 0 0}
+#storySelectionPage .story-controls :is(p,h2){font-size:16px;margin-bottom:9px}
+#storySelectionPage .story-controls button{font-size:16px;min-height:46px;padding-block:8px;border-radius:12px}
+#storySelectionPage .story-controls :is(#gradeButtons,#lengthButtons){margin-bottom:19px}
+}
