@@ -131,3 +131,23 @@ body .background-character{display:none}
 #storySelectionPage .story-controls button{font-size:16px;min-height:46px;padding-block:8px;border-radius:12px}
 #storySelectionPage .story-controls :is(#gradeButtons,#lengthButtons){margin-bottom:19px}
 }
+
+/* Cover art */
+.moon-pages{position:relative;display:block;overflow:hidden;container-type:size;pointer-events:none}
+.moon-pages::before{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:100%;width:max(100cqw,150cqh);aspect-ratio:3/2;background:url("/art/storybook.webp") 0.4% 0.4%/202% 202% no-repeat}
+
+#storySelectionPage .story-cover{position:relative;isolation:isolate;overflow:hidden;background:#241844;padding:0 clamp(14px,2vw,55px) clamp(28px,7dvh,94px);justify-content:flex-end}
+.story-cover .moon-pages{position:absolute;inset:0 0 13%;z-index:-2}
+.story-cover::before{position:absolute;inset:0;content:"";z-index:-1;background:linear-gradient(0deg,#251839 0%,#26193e 13.2%,#2b1d42e6 21%,#2b1d4288 31%,transparent 49%)}
+#storySelectionPage .story-cover h1{font-family:"Batang","Nanum Myeongjo",serif;letter-spacing:-.055em;color:#fff2cf;text-shadow:0 1px 6px #301836}
+#storySelectionPage .story-cover p{color:#fff4e8;margin:14px 0 0;font-size:clamp(16px,1.3vw,29px)}
+#storySelectionPage .story-controls{background:linear-gradient(150deg,#fffdf8,#faf6f9)}
+#storySelectionPage .story-controls h2{color:#352850}
+#storySelectionPage .story-controls :is(.grade-btn,.length-btn){background:#f5f2fb;border-color:#e5dcf1;box-shadow:0 3px 0 #dbd3e8;color:#493369}
+#storySelectionPage .story-controls .ring-4{background:#503674;color:#fff;border-color:#402866;box-shadow:0 3px 0 #372157}
+#storySelectionPage #sampleStory{background:linear-gradient(#ffe4a6,#ffce89);box-shadow:0 4px 0 #dfa762}
+#storySelectionPage #generateStoryBtn:enabled{background:#4e3477}
+#storySelectionPage .story-controls button:focus-visible{outline:3px solid #8c5bc9;outline-offset:3px}
+@media(max-width:760px){#storySelectionPage .story-cover{min-height:clamp(222px,35dvh,385px);padding:0 12px 14px}#storySelectionPage .story-cover p{font-size:14px;margin-top:5px}#storySelectionPage .moon-pages{bottom:15%}.story-cover::before{background:linear-gradient(0deg,#24183b 15.5%,#24183bc4 26%,transparent 48%)}}
+@media(min-width:761px) and (min-aspect-ratio:6/5){#storySelectionPage .moon-pages{bottom:20%}#storySelectionPage .moon-pages::before{left:81%;transform:translate(-81%,-50%)}#storySelectionPage .story-cover::before{background:linear-gradient(0deg,#251839 19%,#26193e 20.5%,#2b1d42c9 26%,transparent 43%)}}
+@media(min-width:761px) and (max-aspect-ratio:6/5){#storySelectionPage:not(.hidden){grid-template-columns:1fr;grid-template-rows:1fr auto}#storySelectionPage .story-cover{min-height:40dvh;padding-bottom:23px}#storySelectionPage .story-controls{padding:18px 4vw}#storySelectionPage .story-controls :is(#gradeButtons,#lengthButtons){margin-bottom:24px}}
